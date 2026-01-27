@@ -1,0 +1,79 @@
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===== Xcode =====
+# User-specific settings
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Build products
+build/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.dSYM.tar.gz
+
+# Xcode workspace & project state
+*.moved-aside
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.pbxuser
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+
+# Swift/LLVM
+*.swp
+*.swo
+
+# ===== Swift Package Manager =====
+.build/
+Packages/
+Package.resolved
+*.xcodeproj
+
+# If you keep Package.resolved for apps (often useful), comment the line above.
+# For libraries, it’s often better to ignore it.
+
+# ===== CocoaPods =====
+Pods/
+# Keep this if you DO NOT want to commit Pods.
+# If your team commits Pods, remove the line above.
+*.xcworkspace
+
+# ===== Carthage =====
+Carthage/Build/
+
+# ===== Accio / Mint (optional) =====
+.accio/
+.mint/
+
+# ===== Fastlane (optional) =====
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# ===== Code Coverage / Logs =====
+*.gcno
+*.gcda
+*.gcov
+*.log
+
+# ===== Tuist (optional) =====
+.tuist-cache/
+Tuist/Dependencies/
+
+# ===== Secrets =====
+*.env
+*.env.*
+*.p12
+*.mobileprovision
+*.cer
